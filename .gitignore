@@ -1,0 +1,119 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Environment & Secrets
+.env
+.env.*
+.envrc
+secrets.yaml
+secrets.yml
+secrets.json
+credentials.json
+api_keys.txt
+*.env
+.env.local
+.env.development
+.env.production
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Certificates & Keys
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.p12
+*.p8
+*.p7b
+private_key*
+*.cert
+*.certificate
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Coverage & Test Outputs
+coverage/
+*.lcov
+test/.test_coverage.dart
+test/test_resources/
+test_driver/
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Temporary Files
+*.tmp
+*.temp
+*.log.*
+
+# Android signing & sensitive files
+*.jks
+*.keystore
+key.properties
+google-services.json
+firebase.json
+GoogleService-Info.plist
+android/app/release/app-release.apk
+android/app/release/app-release.aab
+android/app/debug/app-debug.apk
+
+# iOS sensitive files
+*.mobileprovision
+*.p12
+*.p8
+*.p7b
+ios/Podfile.lock
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
